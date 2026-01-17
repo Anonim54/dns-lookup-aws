@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DNS Lookup</title>
+</head>
+<body>
+    <h1>DNS Lookup</h1>
+
+    <form method="POST" action="/lookup">
+        <input type="text" name="domain" placeholder="example.com">
+        <button type="submit">Sorgula</button>
+    </form>
+
+    {% if result %}
+        <h3>Sonuç</h3>
+        <pre>{{ result }}</pre>
+    {% endif %}
+</body>
+</html>
